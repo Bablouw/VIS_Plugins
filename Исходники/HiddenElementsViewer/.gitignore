@@ -1,0 +1,6 @@
+/.dotnet-cli/
+/artifacts/
+**/bin/
+**/obj/
+*.user
+*.suo

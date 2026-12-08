@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Скопировать марки</Name>
+    <Assembly>CopyRoomTags\CopyRoomTags.dll</Assembly>
+    <AddInId>5BDE8ABF-148B-4277-BCAB-FBF678683ED4</AddInId>
+    <FullClassName>CopyRoomTags.App</FullClassName>
+    <VendorId>ROOM</VendorId>
+    <VendorDescription>Копирование марок помещений из связи Revit</VendorDescription>
+  </AddIn>
+</RevitAddIns>

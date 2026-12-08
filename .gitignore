@@ -1,0 +1,7 @@
+.dotnet-cli/
+artifacts/
+bin/
+obj/
+*.pdb
+*.user
+/Исходники/Плагин/

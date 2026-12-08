@@ -1,0 +1,29 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RevitYear Condition="'$(RevitYear)' == ''">2023</RevitYear>
+    <TargetFramework Condition="'$(RevitYear)' &lt; '2025'">net48</TargetFramework>
+    <TargetFramework Condition="'$(RevitYear)' &gt;= '2025'">net8.0-windows</TargetFramework>
+    <RevitDir Condition="'$(RevitDir)' == ''">C:\Program Files\Autodesk\Revit $(RevitYear)</RevitDir>
+    <UseWPF>true</UseWPF>
+    <PlatformTarget>x64</PlatformTarget>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>CopyRoomTags</AssemblyName>
+    <RootNamespace>CopyRoomTags</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup Condition="'$(RevitYear)' &gt;= '2025' And '$(LocalNet8Pack)' != ''">
+    <KnownFrameworkReference Update="Microsoft.NETCore.App;Microsoft.WindowsDesktop.App;Microsoft.WindowsDesktop.App.WPF;Microsoft.WindowsDesktop.App.WindowsForms;Microsoft.AspNetCore.App"
+                             TargetingPackVersion="$(LocalNet8Pack)" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="RevitAPI">
+      <HintPath>$(RevitDir)\RevitAPI.dll</HintPath>
+      <Private>false</Private>
+      <ExternallyResolved>true</ExternallyResolved>
+    </Reference>
+    <Reference Include="RevitAPIUI">
+      <HintPath>$(RevitDir)\RevitAPIUI.dll</HintPath>
+      <Private>false</Private>
+      <ExternallyResolved>true</ExternallyResolved>
+    </Reference>
+  </ItemGroup>
+</Project>

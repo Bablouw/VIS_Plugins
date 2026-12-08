@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Скрытые элементы</Name>
+    <Assembly>HiddenElementsViewer\HiddenElementsViewer.dll</Assembly>
+    <AddInId>B0F6335F-BE4F-4D24-BC31-65942AB37DCF</AddInId>
+    <FullClassName>HiddenElementsViewer.App</FullClassName>
+    <VendorId>UNI</VendorId>
+    <VendorDescription>Просмотр элементов, вручную скрытых на активном виде</VendorDescription>
+  </AddIn>
+</RevitAddIns>

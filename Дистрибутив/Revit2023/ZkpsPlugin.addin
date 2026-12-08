@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>ЗКПС</Name>
+    <Assembly>ZkpsPlugin\ZkpsPlugin.dll</Assembly>
+    <AddInId>D8D98F13-B603-4A79-8370-73E6EE56BDF2</AddInId>
+    <FullClassName>ZkpsPlugin.App</FullClassName>
+    <VendorId>UNI</VendorId>
+    <VendorDescription>Создание объединённого контура помещений и марки ЗКПС</VendorDescription>
+  </AddIn>
+</RevitAddIns>

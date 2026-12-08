@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Немоделируемые элементы — Спецификации</Name>
+    <Assembly>NonModeledSchedules\NonModeledSchedules.dll</Assembly>
+    <AddInId>6438B67C-F993-4A02-863B-FE2F06837CD0</AddInId>
+    <FullClassName>NonModeled.ScheduleEdition.App</FullClassName>
+    <VendorId>UNI</VendorId>
+    <VendorDescription>Немоделируемые позиции для спецификаций Revit</VendorDescription>
+  </AddIn>
+</RevitAddIns>
