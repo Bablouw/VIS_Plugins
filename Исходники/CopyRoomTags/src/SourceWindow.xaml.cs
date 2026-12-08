@@ -22,7 +22,6 @@ namespace CopyRoomTags
         internal ViewPlan View { get; }
         internal bool MatchesLevel { get; }
         public string Name => View.Name;
-        public string LevelName => View.GenLevel.Name;
 
         public bool Selected
         {
