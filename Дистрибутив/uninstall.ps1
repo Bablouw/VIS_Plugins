@@ -5,7 +5,7 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
-$pluginNames = @('TaskExchange', 'HiddenElementsViewer', 'ZkpsPlugin', 'CopyRoomTags', 'NonModeledSchedules')
+$pluginNames = @('TaskExchange', 'HiddenElementsViewer', 'ZkpsPlugin', 'CopyRoomTags', 'NonModeledSchedules', 'FireAudit')
 
 if ($ValidateOnly) {
     & (Join-Path $PSScriptRoot 'install.ps1') -ValidateOnly

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>Fire Alarm Audit</Name>
+    <Assembly>FireAudit\FireAudit.Host.dll</Assembly>
+    <AddInId>8A98AE80-41B4-49A7-A6C8-BBF585790061</AddInId>
+    <FullClassName>FireAuditHost.App</FullClassName>
+    <VendorId>FAUD</VendorId>
+    <VendorDescription>Fire Alarm Audit</VendorDescription>
+  </AddIn>
+</RevitAddIns>

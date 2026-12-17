@@ -6,8 +6,10 @@
 
 $ErrorActionPreference = 'Stop'
 $supportedVersions = @('2021', '2022', '2023', '2024')
-$pluginNames = @('TaskExchange', 'HiddenElementsViewer', 'ZkpsPlugin', 'CopyRoomTags', 'NonModeledSchedules')
+$pluginNames = @('TaskExchange', 'HiddenElementsViewer', 'ZkpsPlugin', 'CopyRoomTags', 'NonModeledSchedules', 'FireAudit')
 $requiredResources = @(
+    'FireAudit\FireAudit.Host.dll'
+    'FireAudit\LICENSE.txt'
     'TaskExchange\UNI_Задание.rfa'
     'ZkpsPlugin\М_ЗКПС.rfa'
     'NonModeledSchedules\999_Пустышка.rfa'
@@ -117,7 +119,7 @@ try {
     Write-Host
     Write-Host 'Revit ribbon tab: VIS' -ForegroundColor Cyan
     Write-Host 'Panel Common: Task Exchange, Hidden Elements, Copy Room Tags, Schedule Items'
-    Write-Host 'Panel SS: Create ZKPS'
+    Write-Host 'Panel SS: Create ZKPS, Fire Alarm Audit'
     exit 0
 }
 catch {

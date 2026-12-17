@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <LangVersion>latest</LangVersion>
+    <PlatformTarget>x64</PlatformTarget>
+    <BaseOutputPath Condition="'$(HostBuild)'=='true'">bin\Host\</BaseOutputPath>
+    <IntermediateOutputPath Condition="'$(HostBuild)'=='true'">obj\Host\</IntermediateOutputPath>
+    <Revit>C:\Program Files\Autodesk\Revit 2022</Revit>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <AssemblyName>FireAudit</AssemblyName>
+    <AssemblyName Condition="'$(HostBuild)'=='true'">FireAudit.Host</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Host.cs" Condition="'$(HostBuild)'=='true'" />
+    <Compile Include="Rules.cs;Zones.cs;Scan.cs;Window.cs;Navigation.cs;Preview.cs" Condition="'$(HostBuild)'!='true'" />
+    <Reference Include="RevitAPI"><HintPath>$(Revit)\RevitAPI.dll</HintPath><Private>false</Private></Reference>
+    <Reference Include="RevitAPIUI"><HintPath>$(Revit)\RevitAPIUI.dll</HintPath><Private>false</Private></Reference>
+  </ItemGroup>
+</Project>
