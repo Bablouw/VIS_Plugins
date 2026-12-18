@@ -16,25 +16,9 @@ $requiredResources = @(
     'NonModeledSchedules\ScheduleIcon.png'
 )
 
-function Assert-LocalPath {
-    param([Parameter(Mandatory = $true)][string]$Path)
-
-    $fullPath = [System.IO.Path]::GetFullPath($Path)
-    if ($fullPath.StartsWith('\\')) {
-        throw "Network paths are not allowed: $fullPath"
-    }
-
-    $root = [System.IO.Path]::GetPathRoot($fullPath)
-    $drive = New-Object System.IO.DriveInfo($root)
-    if ($drive.DriveType -eq [System.IO.DriveType]::Network) {
-        throw "Network drives are not allowed: $root"
-    }
-}
-
 function Test-Distribution {
     param([Parameter(Mandatory = $true)][string]$Root)
 
-    Assert-LocalPath -Path $Root
     foreach ($version in $supportedVersions) {
         $versionRoot = Join-Path $Root "Revit$version"
         foreach ($resource in $requiredResources) {
@@ -81,8 +65,6 @@ try {
     foreach ($version in $RevitVersion) {
         $sourceRoot = Join-Path $packageRoot "Revit$version"
         $targetRoot = Join-Path $env:APPDATA "Autodesk\Revit\Addins\$version"
-        Assert-LocalPath -Path $sourceRoot
-        Assert-LocalPath -Path $targetRoot
         New-Item -ItemType Directory -Path $targetRoot -Force | Out-Null
 
         foreach ($plugin in $pluginNames) {

@@ -19,11 +19,6 @@ try {
         throw 'Close Revit completely before uninstalling.'
     }
 
-    $appDataRoot = [IO.Path]::GetPathRoot([IO.Path]::GetFullPath($env:APPDATA))
-    if ($appDataRoot.StartsWith('\\') -or [IO.DriveInfo]::new($appDataRoot).DriveType -eq [IO.DriveType]::Network) {
-        throw 'Network paths and drives are not allowed.'
-    }
-
     foreach ($version in $RevitVersion) {
         $targetRoot = Join-Path $env:APPDATA "Autodesk\Revit\Addins\$version"
         $packageRoot = Join-Path $PSScriptRoot "Revit$version"
